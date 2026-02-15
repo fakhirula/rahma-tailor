@@ -1,0 +1,35 @@
+@import "tailwindcss";
+@plugin '../hero.ts';
+@import url("https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;600;700&family=Source+Sans+3:wght@400;500;600;700&display=swap");
+
+@source '../../node_modules/@heroui/theme/dist/**/*.{js,ts,jsx,tsx}';
+@custom-variant dark (&:is(.dark *));
+
+:root {
+	--font-heading: "Playfair Display", serif;
+	--font-body: "Source Sans 3", sans-serif;
+}
+
+body {
+	font-family: var(--font-body);
+	background: radial-gradient(circle at top, #f8fafc, #eef2f6 45%, #e7edf3 100%);
+	color: #0f172a;
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+	font-family: var(--font-heading);
+}
+
+.section-surface {
+	background: linear-gradient(135deg, rgba(255, 255, 255, 0.96), rgba(241, 245, 249, 0.9));
+	border: 1px solid rgba(226, 232, 240, 0.8);
+}
+
+.section-muted {
+	background: linear-gradient(180deg, rgba(241, 245, 249, 0.95), rgba(226, 232, 240, 0.85));
+}
